@@ -280,7 +280,7 @@ install_claude() {
     fi
 
     log_inst "安装 Claude Code..."
-    npm install -g @anthropic-ai/claude-code || {
+    $NEED_SUDO npm install -g @anthropic-ai/claude-code || {
         log_err "Claude Code 安装失败，请检查 npm 和网络"
         return 1
     }
